@@ -1,0 +1,182 @@
+<html>
+<head>
+  <link rel="stylesheet"   href="prj.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>Car Rental Website</title>
+</head>
+
+<body>
+  <header>
+   
+    <nav>
+      <div class="logo">
+      </div>
+      <h4>IRANRENT</h4>
+ 
+        <button data-label="Register" class="rainbow-hover">
+          <a href="http://localhost/Prj/index.php"> Register </a>  </button>
+ 
+        
+      </ul>
+    </div>
+    </nav>
+
+
+
+    
+    <div class="hero-text">
+      <h1>Rent Your Dream Car Today!</h1>
+      <p>Explore a wide range of cars for rent at affordable prices</p>
+      
+    </div>
+  </header>
+  <br><br><br><br><br><br><br><br>
+  <section>
+    
+    <div class="header"><h1>Available Vehicles</h1><h3>Whether you're looking for 
+       a practical economy car or a luxury SUV<br>
+       we have the perfect vehicle for your needs
+       <br> Here are just a few of our available options</h3></div>
+
+    <br><br><br><br><br><br>
+    <div id="main">
+<div class="container">
+<div class="painel ativo" 
+style="background-image: url('image/car2/p11.jpg')">
+<h5>$45 for a day</h5>
+<a href="#" target="blank"><h3>GLC Coupe</h3></a>
+</div>
+
+<div class="painel" 
+style="background-image: url('image/car1/p.jpg')">
+<h5>$60 for a day</h5>
+<a href="#" ><h3>SL Roadster</h3></a>
+
+</div>
+
+
+<div class="painel" 
+style="background-image: url('image/Pcar5/p6.jpg')">
+<h5>$25 for a day</h5>
+<a href="#" target="blank"><h3>Continenral GTS</h3></a>
+
+</div>
+<div class="painel" 
+style="background-image: url('image/Pcar3/p13.jpg')">
+<h5>$35 for a day</h5>
+<a href="#" target="blank"><h3>718 cayman</h3></a>
+
+</div>
+<div class="painel" 
+style="background-image: url('image/Pcar1/p6.jpg')">
+<h5>$40 for a day</h5>
+<a href="#" target="blank"><h3>Taycan GTS</h3></a>
+
+</div>
+
+<div class="painel" 
+style="background-image: url('image/Pcar4/p17.jpg')">
+<h5>$45 for a day</h5>
+<a href="#" target="blank"><h3>911</h3></a>
+
+</div>
+
+<div class="painel" 
+style="background-image: url('image/Pcar2/p8.jpg')">
+<h5>$50 for a day</h5>
+<a href="#" target="blank"><h3>Macan</h3></a>
+
+</div>
+</div>
+<br><br><br><br>
+<br><br><br><br>
+<br><br><br><br>
+
+<hr>
+
+<br><br><br>
+<h1>Fees and Payment Options</h1>
+<br><br><br><br>
+
+<div class="section">
+
+  <div class="part part1">
+    <h2>Transparent Pricing</h2>
+    <p>Our pricing is transparent and upfront,
+       with no hidden fees or surprises.
+        We also offer discounts for long-term rentals.</p>
+  </div>
+  
+  <div class="part part2">
+    <h2>Payment Options</h2>
+    <p>Choose from a variety of payment options, including credit card,
+       debit card, and PayPal. Add-ons and upgrades can also be paid for
+        in advance or at the time of pick-up.</p>
+  </div>
+  
+  <div class="part part3">
+    <h2>No Deposit Required</h2>
+    <p>You don't need to make a deposit to reserve your rental car. 
+      Payment in full is only due when you pick up your car.</p>
+  </div>
+</div>
+
+</section>
+
+<br><br><br><br>
+
+<hr>
+  <footer>
+    <div class="footer-links">
+      <ul>
+        <li><a href="PRIVACY POLICY.html">Privacy Policy</a></li>
+        <li><a href="Terms of Service.html">Terms of Service</a></li>
+        <li><a href="FAQ.html">FAQ</a></li>
+        <li><a href="About.html">About Us</a></li>
+        
+      </ul>
+    </div>
+  </footer>
+
+
+
+  <div class="social-media">
+    <br>
+    <h5> Follow us </h5>
+    <a href="#"><img src="image/facebook-G.gif" alt="Facebook" title="Facebook"></a>
+    <a href="#"><img src="image/Instagram G.gif" alt="Instagram" title="Instagram"></a>
+    <a href="#"><img src="image/twitter G.gif" alt="Twitter" title="Twitter"></a>
+  </div>
+
+<br><br><br>
+
+
+</body>
+</html>
+
+
+<script>
+
+const paineis = document.querySelectorAll('.painel');
+paineis.forEach(painel => {
+painel.addEventListener('click', (event) => {
+    event.stopPropagation();
+    event.preventDefault();
+    removeActiveClasses();
+painel.classList.toggle('ativo');
+})
+})
+
+function removeActiveClasses() {
+    paineis.forEach(painel => {
+        painel.classList.remove('ativo');
+    })
+}
+
+
+
+
+
+</script>

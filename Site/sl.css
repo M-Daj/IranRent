@@ -1,0 +1,151 @@
+body{
+background-color: black;
+
+}
+header{
+color: aliceblue;
+
+}
+
+h1{
+right: 20%;
+
+}
+
+.slideshow-container {
+    position: relative;
+    margin: auto;
+  }
+  
+  .mySlides img {
+    width: 100%;
+  }
+  
+  .text {
+    position: absolute;
+    bottom: 8px;
+    color: white;
+    padding-left: 10px;
+  }
+  .image{
+    size: auto;
+  }
+  
+  .numText {
+    color: #f2f2f2;
+    font-size: 12px;
+    padding: 8px 12px;
+    position: absolute;
+    top: 0;
+  }
+  
+  .prev, .next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+  }
+  
+  .next {
+    right: 20px;
+  }
+  
+  .prev {
+    left: 20px;
+  }
+  
+  .dot-wrapper {
+    display: flex;
+    justify-content: center;
+  }
+  
+  .dot {
+    cursor: pointer;
+    height: 15px;
+    width: 15px;
+    background-color: rgb(255, 255, 255);
+    display: inline-block;
+    border-radius: 50%;
+    margin-left: 5px;
+  }
+  
+  .dot.active {
+    background-color: rgb(95, 95, 95);
+  }
+  footer
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+  }
+
+  h5  { 
+    text-align: center;
+    color: #f2f2f2;}
+
+
+  .container {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  }
+
+  h2 {
+    text-align: center;
+    color: #333;
+  }
+
+  .input-group {
+    margin-bottom: 10px;
+  }
+
+  .input-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #666;
+  }
+
+  .input-group input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+  }
+
+  .input-group select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+  }
+
+  .input-group input[type="submit"] {
+    background-color: #333;
+    color: #fff;
+    cursor: pointer;
+  }
+
+  .result {
+    margin-top: 20px;
+    background-color: #f4f4f4;
+    padding: 10px;
+    border-radius: 5px;
+  }
+
+  .result p {
+    font-size: 18px;
+    color: #333;
+  }
+
+
+
+
+
+
+
+
+  

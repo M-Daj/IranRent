@@ -1,0 +1,408 @@
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+
+
+
+body{
+    text-align: center;
+    background-color: #000000;
+
+}
+
+header {
+  background-color: #000000;
+  padding: 20px;
+}
+
+
+
+header h1 {
+  color: #fdfdfd;
+  font-size: 24px;
+}
+
+#page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: fade-in 5s ease-out;
+}
+
+#container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+#h3 {
+  color: rgb(255, 255, 255);
+}
+
+#ring {
+  width: 190px;
+  height: 190px;
+  border: 1px solid transparent;
+  border-radius: 50%;
+  position: absolute;
+}
+
+#ring:nth-child(1) {
+  border-bottom: 8px solid rgb(255, 141, 249);
+  animation: rotate1 2s linear infinite;
+}
+
+@keyframes rotate1 {
+  from {
+    transform: rotateX(50deg) rotateZ(110deg);
+  }
+
+  to {
+    transform: rotateX(50deg) rotateZ(470deg);
+  }
+}
+
+#ring:nth-child(2) {
+  border-bottom: 8px solid rgb(255,65,106);
+  animation: rotate2 2s linear infinite;
+}
+
+@keyframes rotate2 {
+  from {
+    transform: rotateX(20deg) rotateY(50deg) rotateZ(20deg);
+  }
+
+  to {
+    transform: rotateX(20deg) rotateY(50deg) rotateZ(380deg);
+  }
+}
+
+#ring:nth-child(3) {
+  border-bottom: 8px solid rgb(0,255,255);
+  animation: rotate3 2s linear infinite;
+}
+
+@keyframes rotate3 {
+  from {
+    transform: rotateX(40deg) rotateY(130deg) rotateZ(450deg);
+  }
+
+  to {
+    transform: rotateX(40deg) rotateY(130deg) rotateZ(90deg);
+  }
+}
+
+#ring:nth-child(4) {
+  border-bottom: 8px solid rgb(252, 183, 55);
+  animation: rotate4 2s linear infinite;
+}
+
+@keyframes rotate4 {
+  from {
+    transform: rotateX(70deg) rotateZ(270deg);
+  }
+
+  to {
+    transform: rotateX(70deg) rotateZ(630deg);
+  }
+}
+
+
+
+
+
+section {
+  margin: 50px 0;
+  color: #fff;
+}
+
+section h2 {
+  color: #666;
+  font-size: 20px;
+}
+
+section p {
+  color: #ffffff;
+}
+
+
+.loader {
+  position: relative;
+}
+
+.circle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 0px;
+  height: 0px;
+  border-radius: 100%;
+  opacity: 0;
+  animation: pulse_4923 4s infinite linear;
+  border: 0.5px solid #f3f3f3;
+  box-shadow: 0px 0px 5px #eef0e5;
+}
+
+.circle:nth-child(1) {
+  animation-delay: .2s;
+}
+
+.circle:nth-child(2) {
+  animation-delay: .4s;
+}
+
+.circle:nth-child(3) {
+  animation-delay: .8s;
+}
+
+.circle:nth-child(4) {
+  animation-delay: 1s;
+}
+
+@keyframes pulse_4923 {
+  0% {
+    opacity: 0.0;
+    width: 0px;
+    height: 0px;
+    transform: translate(-50%, -50%) scale(1);
+  }
+
+  10% {
+    opacity: 0.5;
+    transform: translate(-50%, -50%) scale(2);
+  }
+
+  100% {
+    opacity: 0.0;
+    width: 100px;
+    height: 100px;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
+
+
+
+
+
+
+
+
+.center-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 5vh;
+}
+
+
+.Btn {
+  width: 300px;
+  height: 45px;
+  border-radius: 100px;
+  border: chartreuse;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  color: rgb(0, 0, 0);
+  background-color: transparent;
+  cursor: pointer;
+  position: relative;
+  background: linear-gradient( to right,#44ea76, #39fad7);
+  transition-duration: .10s;
+  letter-spacing: 1.4px;
+}
+
+.svgIcon path {
+  fill: white;
+  align-items: center;
+}
+
+.Btn:hover {
+  transform: scale(0.95);
+  transition-duration: .3s;
+}
+
+.Btn::before {
+  content: "";
+  position: absolute;
+  width: 80%;
+  height: 30%;
+  background: linear-gradient( to right,#44ea76, #39fad7);
+  filter: blur(10px);
+  bottom: -3px;
+  z-index: -1;
+  transition-duration: .3s;
+}
+
+.Btn:hover::before {
+  bottom: -1px;
+  filter: blur(5px);
+  transition-duration: .3s;
+}
+
+
+
+footer {
+  background-color: #d1d1d1;
+  color: #000000;
+  padding: 10px;
+  text-align: center;
+  
+}
+
+
+.pyramid-loader {
+  position: relative;
+  width: 300px;
+  height: 300px;
+  display: block;
+  transform-style: preserve-3d;
+  transform: rotateX(-20deg);
+}
+
+.wrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  animation: spin 4s linear infinite;
+}
+
+@keyframes spin {
+  100% {
+    transform: rotateY(360deg);
+  }
+}
+
+
+@keyframes fade-in {
+            70% {
+              opacity: ;
+              transform: translateY(2px);
+            }
+           0% {
+              opacity: 0;
+              transform: translateY(1);
+            }
+        }
+
+</style>
+</head>
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>About</title>
+</head>
+<body>
+  <header>
+
+
+
+
+   
+
+
+
+
+
+
+
+
+
+
+    <h1>Explanations about the IranRent site</h1>
+  </header>
+<br><br><br><br><br><br><br>
+
+  <div id="page">
+    <div id="container">
+        <div id="ring"></div>
+        <div id="ring"></div>
+        <div id="ring"></div>
+        <div id="ring"></div>
+        <div id="h3"> <h4> <b>IranRent</b></h4></div>
+    </div>
+</div>
+
+
+<br><br><br><br><br><br><br><hr>
+
+    <section>
+     
+      <p>
+        Iran Rent Group is one of the most successful car rental companies in the world. <br>
+        group is one of the leading global suppliers of high-end passenger cars and premium vans.<br>
+        It offers financing, leasing, car sharing and car rental, fleet management, digital services <br>
+        for charging and payment, insurance brokerage, as well as innovative transportation services. <br>
+        Many of these services have not yet been provided <hr>
+
+
+       
+
+
+        
+        The founders of the company are a software student in 1402. Several large companies, including Porsche <br>
+        and Benz, are among the pioneers in partnering with us. Shaping the future of transportation in a safe <br>
+        and sustainable way is both a motivation and a commitment. The company's focus therefore remains on <br>
+        innovative and green technologies as well as safe and superior vehicles that both fascinate and inspire. <hr>
+        
+        Mercedes-Benz Porsche and ... continue to systematically invest in the development of efficient powertrains <br>
+        and set a course for an all-electric future: the brand with the three-pointed star pursues its goal of <br>
+        becoming all-electric where market conditions allow. The world's leading automotive company is accelerating <br>
+        toward an all-electric, software-driven future as it transitions from first electric to electric. <br>
+        The company's efforts are also focused on the intelligent connection of vehicles, autonomous driving <br>
+        and new concepts of movement as Mercedes-Benz sees it as its desire and commitment to fulfill <br>
+        its responsibility towards society and the environment. <hr>
+        
+        Iran Rent offers its vehicles and services in almost all countries of the world from <br>
+        Europe,North and Latin America, Asia and Africa. <br>
+        
+        The company is listed on the Frankfurt and Stuttgart stock exchanges. In 2022, <br>
+        the group had about 300 employees and has leased 2.5 million vehicles. The group's revenue <br>
+        was 150.0 billion euros and the group's EBIT was 20.5 billion euros. <br>
+      
+    </p>
+    <br><br><br><br><br><br>
+    
+    
+    <div class="loader">
+        <div class="circle"></div>
+        <div class="circle"></div>
+        <div class="circle"></div>
+        <div class="circle"></div>
+      </div>
+    
+    
+    
+    
+    
+    
+    
+    
+    <br><br><br><br><br><br>
+  
+    </section>
+
+  </main>
+
+  <footer>
+    <p>All rights reserved for my site</p>
+
+  </footer>
+
+ 
+
+
+
+</body>
+</html>
